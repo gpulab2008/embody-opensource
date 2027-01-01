@@ -5,6 +5,12 @@
 **[进入 GPULab 云电脑 → www.gpulab.top](https://www.gpulab.top/)**　·　[具身智能知识库](https://my.feishu.cn/wiki/VDGpwwnrxiZMJzkc91scCOFJn8b)　·　[高清远程桌面实际样例](#远程桌面实拍)　·　[首次使用](#首次使用)
 
 在普通笔记本上也能打开带有非常流畅的远程图形化界面的GPU云电脑（3090 4090 5090 a100等GPU型号随意切换 关机不计费），![大家再也不用购买昂贵的GPU电脑了](assets/gpu-highlight.svg)。**仿真和训练在云端 GPU 上运行，本地无需安装整套仿真环境。**
+<details>
+<summary>查看平台功能总览</summary>
+
+![Ubuntu 远程桌面与 GPULab 功能总览](assets/all.jpg)
+
+</details>
 
 ## 云端一键启动 · 25 个项目与环境入口
 
@@ -49,13 +55,6 @@
 - **代码与依赖下载**：默认提供 GitHub、Codex 和 pip 等常用开发服务的访问加速。
 - **费用管理**：支持闲时自动关机；云电脑运行期间每隔 2 小时向飞书告警群发送提醒。团队可通过配额 Key 分配实验预算。
 
-<details>
-<summary>查看平台功能总览与登录界面</summary>
 
-![Ubuntu 远程桌面与 GPULab 功能总览](assets/all.jpg)
-
-![GPULab 登录界面与使用说明](assets/login.png)
-
-</details>
 
 本仓库汇总 GPULab 云端镜像的使用指南与实拍素材，不包含云平台后端或第三方项目源码。欢迎通过 Issue 补充镜像使用经验或反馈失效链接。

@@ -2,7 +2,7 @@
 
 **[进入 GPULab 云电脑 → www.gpulab.top](https://www.gpulab.top/)**　·　[具身智能知识库](https://my.feishu.cn/wiki/VDGpwwnrxiZMJzkc91scCOFJn8b)　·　[高清远程桌面实拍](#远程桌面实拍)　·　[首次使用](#首次使用)
 
-在普通笔记本上也能打开云端 Ubuntu 图形桌面。用鼠标旋转 3D 视角、放大查看机器人关节，再切到终端读训练日志。**仿真和训练在云端 GPU 上运行，本地无需安装整套仿真环境。**
+在普通笔记本上也能打开带有非常流畅的远程图形化界面的GPU电脑云电脑（3090 4090 5090 a100等GPU型号随意切换 关机不计费），大家再也不用自己购买昂贵的GPU电脑了。**仿真和训练在云端 GPU 上运行，本地无需安装整套仿真环境。**
 
 ## 云端一键启动 · 25 个项目与环境入口
 
@@ -10,7 +10,7 @@
 
 | 想做什么 | 点击打开启动指南 |
 | :--- | :--- |
-| **3D 仿真** | [**Isaac Sim**](https://my.feishu.cn/wiki/OfGpwboyIisOR9ksxgkcQEVRnGe) · [**Isaac Gym**](https://my.feishu.cn/wiki/YHN4w4HSIiJcQhk8rIwcvycwnWb) · [**MuJoCo**](https://my.feishu.cn/wiki/YHN4w4HSIiJcQhk8rIwcvycwnWb) |
+| **具身 仿真** | [**Isaac Sim**](https://my.feishu.cn/wiki/OfGpwboyIisOR9ksxgkcQEVRnGe) · [**Isaac Gym**](https://my.feishu.cn/wiki/YHN4w4HSIiJcQhk8rIwcvycwnWb) · [**MuJoCo**](https://my.feishu.cn/wiki/YHN4w4HSIiJcQhk8rIwcvycwnWb) |
 | **强化学习** | [**Isaac Lab**](https://my.feishu.cn/wiki/AZrww19nNi9lNTkpiNTc1Ssinhg) · [**mjlab**](https://my.feishu.cn/wiki/DA9XwYN7lilUF5k6iyocPwZMnYc) |
 | **模仿学习与动作跟踪** | [BeyondMimic](https://my.feishu.cn/wiki/HS6hwW1hRiCWVMk5bt0cxhdnn6v) · [SuperMimic](https://my.feishu.cn/wiki/KftvwRQC7irDKhkE1IJc4QZ5nOh) · [Unitree-RL-Mjlab + GVHMR + GMR](https://my.feishu.cn/wiki/SkeNwICOditebAkNq5ucxHd3n4g) |
 | **视觉语言动作模型（VLA）** | [OpenVLA](https://my.feishu.cn/wiki/Y4Z9wbn4MiV1iXkC256crqLSnLb) · [π0.5 / π0](https://my.feishu.cn/wiki/NorVwaEN9iChw7kS3WScGhF7njV) · [蚂蚁灵波 LingBot-VLA 2.0](https://my.feishu.cn/wiki/X0j8we1JGi8ol0kbP0LcAjlVn9e) |

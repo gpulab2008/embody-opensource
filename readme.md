@@ -2,7 +2,7 @@
 
 > **在新标签页打开链接**：按住 `Ctrl`（Windows / Linux）或 `⌘`（Mac）单击链接，也可以用鼠标中键点击。
 
-**[进入 GPULab 云电脑 → www.gpulab.top](https://www.gpulab.top/)**　·　[具身智能知识库](https://my.feishu.cn/wiki/VDGpwwnrxiZMJzkc91scCOFJn8b)　·　[高清远程桌面实际样例](#远程桌面实拍)　·　[首次使用](#首次使用)
+**[进入 GPULab 云电脑 → www.gpulab.top](https://www.gpulab.top/)**　·　[具身智能知识库](https://my.feishu.cn/wiki/VDGpwwnrxiZMJzkc91scCOFJn8b)　·　[高清远程桌面实际样例](#远程桌面实拍)
 
 在普通笔记本上也能打开带有非常流畅的远程图形化界面的GPU云电脑（3090 4090 5090 a100等GPU型号随意切换 关机不计费），![大家再也不用购买昂贵的GPU电脑了](assets/gpu-highlight.svg)。**仿真和训练在云端 GPU 上运行，本地无需安装整套仿真环境。**
 <details>
@@ -41,13 +41,6 @@
 | [![小鸭子机器人与障碍物](assets/duck.jpg)](assets/duck.jpg) | [![人形机器人与参考姿态叠加显示](assets/yushu.jpg)](assets/yushu.jpg) | [![三维工作台、货箱与机器人](assets/house.jpg)](assets/house.jpg) |
 
 图中 FPS 为仿真程序显示的帧率，不代表远程桌面的传输帧率。实际交互流畅度还取决于网络和云端负载。
-
-## 首次使用
-
-1. **选项目**：例如，想看双足机器人走路，先打开 [MicroDuck 启动指南](https://my.feishu.cn/wiki/NMzEwMLUNiSUQdkO7zhcc5n6nht)。
-2. **开云电脑**：登录 [www.gpulab.top](https://www.gpulab.top/)，按指南选择对应的预装镜像和 GPU，确认费用后开机。可选机型包括 RTX 3090、4090、5090 和 A100，具体以平台库存为准。
-3. **连接图形桌面**：按照平台提示连接 Ubuntu 桌面，在终端执行指南中的示例命令，打开仿真窗口查看动作。
-4. **结束实验**：保存结果，在平台确认云电脑已关机。平台按量收费，关机后停止计算计费；仅关闭远程桌面窗口不等于关机。
 
 ## 开发与设备支持
 

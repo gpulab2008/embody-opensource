@@ -2,7 +2,7 @@
 
 > **在新标签页打开链接**：按住 `Ctrl`（Windows / Linux）或 `⌘`（Mac）单击链接，也可以用鼠标中键点击。
 
-**[进入 GPULab 云电脑 → www.gpulab.top](https://www.gpulab.top/)**　·　[具身智能知识库](https://my.feishu.cn/wiki/VDGpwwnrxiZMJzkc91scCOFJn8b)　·　[高清远程桌面实际样例](#远程桌面实拍)·　[扫码加入具身智能交流群](https://my.feishu.cn/wiki/DBxewcx2piOFUjkny3Rcn32dnJb)
+**[进入 GPULab 云电脑 → www.gpulab.top](https://www.gpulab.top/)**　·　[具身智能知识库](https://my.feishu.cn/wiki/VDGpwwnrxiZMJzkc91scCOFJn8b)　·　[高清远程桌面实际样例](#远程桌面实拍)  ·　[扫码加入具身智能交流群](https://my.feishu.cn/wiki/DBxewcx2piOFUjkny3Rcn32dnJb)
 
 在普通笔记本上也能打开带有非常流畅的远程图形化界面的GPU云电脑（3090 4090 5090 a100等GPU型号随意切换 关机不计费），![大家再也不用购买昂贵的GPU电脑了](assets/gpu-highlight.svg)。**仿真和训练在云端 GPU 上运行，本地无需安装整套仿真环境。**
 <details>

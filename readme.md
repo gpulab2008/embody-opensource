@@ -1,5 +1,7 @@
 # GPULab · 具身智能可视化 GPU 云电脑
 
+> **在新标签页打开链接**：按住 `Ctrl`（Windows / Linux）或 `⌘`（Mac）单击链接，也可以用鼠标中键点击。
+
 **[进入 GPULab 云电脑 → www.gpulab.top](https://www.gpulab.top/)**　·　[具身智能知识库](https://my.feishu.cn/wiki/VDGpwwnrxiZMJzkc91scCOFJn8b)　·　[高清远程桌面实际样例](#远程桌面实拍)　·　[首次使用](#首次使用)
 
 在普通笔记本上也能打开带有非常流畅的远程图形化界面的GPU云电脑（3090 4090 5090 a100等GPU型号随意切换 关机不计费），![大家再也不用购买昂贵的GPU电脑了](assets/gpu-highlight.svg)。**仿真和训练在云端 GPU 上运行，本地无需安装整套仿真环境。**
@@ -21,7 +23,6 @@
 | **ROS 开发** | [Ubuntu 20.04 + ROS 1 Noetic](https://my.feishu.cn/wiki/TG24wA7m3iU57ek8dDgc9Qs3nVe) · [Ubuntu 22.04 + ROS 2 Humble](https://my.feishu.cn/wiki/WoCCwOpQ2iOqfrkddZ3csp9knAf) |
 | **基础镜像** | [Ubuntu 22.04 + 驱动 595.58.03 + CUDA 13.2](https://my.feishu.cn/wiki/V0TpwQUNNiTghtkZxeockResnKh) · [Ubuntu 24.04](https://my.feishu.cn/wiki/XfCaw7IxJiPiuOk3OCFcezwUnag) |
 
-> Isaac Gym 与 MuJoCo 目前指向同一份指南，启动前请核对镜像名称。
 
 ## 远程桌面实际样例
 
